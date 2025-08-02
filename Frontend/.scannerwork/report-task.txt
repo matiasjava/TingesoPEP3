@@ -1,0 +1,6 @@
+projectKey=front
+serverUrl=http://localhost:9000
+serverVersion=25.6.0.109173
+dashboardUrl=http://localhost:9000/dashboard?id=front
+ceTaskId=98e16143-d250-4445-96f6-bd11a6b7b85e
+ceTaskUrl=http://localhost:9000/api/ce/task?id=98e16143-d250-4445-96f6-bd11a6b7b85e
